@@ -1,0 +1,31 @@
+PROYECTO: Tres en Raya (Tic Tac Toe) - Practica TDD
+Grupo D - Curso Testing, Implantacion y Mantenimiento de Sistemas
+
+CONTENIDO DE ESTA CARPETA
+- tres_en_raya.py        Logica del juego (clase TresEnRaya). No depende de la interfaz.
+- test_tres_en_raya.py   13 pruebas unitarias (unittest) que cubren los 6 requerimientos.
+- jugar.py               Interfaz de consola para jugar (dos jugadores).
+- demostracion_tdd.py    Reproduce la evidencia Rojo/Verde/Azul de las 13 pruebas.
+- Informe semana 1 videojuegos.docx   Informe (con la seccion 4 detallada de los 13 casos).
+
+COMO EJECUTAR (abre una terminal en esta carpeta)
+1) Jugar por consola:
+      python jugar.py
+   Elige casillas 1-9. Sirve para capturar el juego funcionando.
+
+2) Ejecutar las 13 pruebas (todas pasan = fase VERDE final):
+      python -m unittest test_tres_en_raya -v
+
+3) Reproducir el ciclo TDD de las 13 pruebas (para tus capturas):
+      python demostracion_tdd.py
+   Muestra, por cada prueba:  ROJO = FALLA,  VERDE = PASA,  AZUL = PASA.
+
+CAPTURAS PARA EL INFORME (seccion 4 del Word: TEST-01 a TEST-13)
+- Fase ROJO  -> la linea "FALLA" que imprime demostracion_tdd.py para esa prueba.
+- Fase VERDE -> la linea "PASA".
+- Fase AZUL  -> la linea "PASA" (o la salida de "python -m unittest -v").
+
+NOTA
+- Son 13 funciones de prueba en total (una por cada caso TEST-01..TEST-13 del informe).
+- La logica (tres_en_raya.py) esta separada de la interfaz (jugar.py).
+- Requisitos: Python 3.x. No requiere instalar librerias externas.
