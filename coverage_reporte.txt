@@ -1,0 +1,14 @@
+Reporte de cobertura - Tres en Raya (TDD) - Semana 3
+Comando: coverage run --source=tres_en_raya -m unittest test_tres_en_raya
+         coverage report -m
+
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+tres_en_raya.py      43      0   100%
+-----------------------------------------------
+TOTAL                43      0   100%
+
+Resultado de la suite:
+Ran 18 tests in 0.001s
+
+OK

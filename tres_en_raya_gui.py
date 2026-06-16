@@ -6,7 +6,7 @@ Reutiliza la logica de tres_en_raya.py: la interfaz NO conoce las reglas
 del juego, solo pide jugadas a la clase TresEnRaya y dibuja su estado.
 Esta separacion logica/interfaz es uno de los lineamientos de la practica.
 
-Ejecutar:  python juego_gui.py
+Ejecutar:  python tres_en_raya_gui.py
 Requisitos: Python 3.x con Tkinter (incluido en la instalacion estandar).
 """
 import tkinter as tk

@@ -7,7 +7,7 @@ Desarrollada con la metodologia TDD - Test Driven Development.
 
 Esta capa no imprime ni lee nada por si misma: solo modela el estado del
 tablero, valida las jugadas y resuelve la condicion de fin de partida.
-Las interfaces (jugar.py para consola y juego_gui.py para Tkinter) la
+Las interfaces (jugar.py para consola y tres_en_raya_gui.py para Tkinter) la
 utilizan sin conocer sus detalles internos. Esta separacion logica/interfaz
 es uno de los lineamientos obligatorios de la practica.
 """
